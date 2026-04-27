@@ -1,0 +1,52 @@
+body {
+ justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    display: flex;
+    background-color: rgb(188, 238, 233);
+}
+
+.container {
+  width: 360px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  text-align: center;
+  background: rgb(250, 249, 249);
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  
+}
+
+label{
+  text-align: left;
+  font-weight: 100;
+  color:blue;
+}
+
+input {
+  padding: 8px;
+  border: 2px solid gray;
+}
+
+
+
+button {
+  padding: 10px;
+  background-color: rgb(92, 92, 232);
+  color: wheat;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-top: 5px;
+  font-weight: 100px;
+}
+
+button:hover {
+  background-color: rgb(22, 4, 125);
+}
